@@ -230,7 +230,8 @@ class Moderation(commands.Cog):
             return await interaction.response.send_message("You can't ban yourself.", ephemeral=True)
 
         await interaction.response.defer()
-        dm_sent = await self.dm(user, interaction.guild, "banned", COLORS["red"], reason) if member else None
+        appeals = interaction.client.get_cog("Appeals")
+        dm_sent = await appeals.send_ban_dm(interaction.guild, user, reason) if member else None
         try:
             await interaction.guild.ban(
                 user, reason=self.audit_reason(interaction, reason), delete_message_seconds=delete_days * 86400

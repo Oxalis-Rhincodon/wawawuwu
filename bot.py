@@ -14,7 +14,7 @@ load_dotenv()
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("modbot")
 
-EXTENSIONS = ("logs", "moderation", "autorole", "staff", "tickets")
+EXTENSIONS = ("logs", "moderation", "autorole", "staff", "tickets", "appeals")
 
 # Hides each command from members who lack this Discord permission (staff still need the matching
 # staff group to actually use it). Admins can show a command to more roles in

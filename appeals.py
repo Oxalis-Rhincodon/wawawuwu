@@ -152,7 +152,7 @@ class Appeals(commands.Cog):
 
     @app_commands.command(description="Set where ban appeals are sent")
     @app_commands.guild_only()
-    @app_commands.default_permissions(administrator=True)
+    @app_commands.default_permissions(manage_guild=True)
     async def appealchannel(self, interaction: discord.Interaction,
                             channel: discord.TextChannel):
         with db:

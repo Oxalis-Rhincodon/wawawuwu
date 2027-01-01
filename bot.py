@@ -35,6 +35,7 @@ COMMAND_VISIBILITY = {
     "setup_logs": discord.Permissions(manage_guild=True),
     "setlog": discord.Permissions(manage_guild=True),
     "autorole": discord.Permissions(manage_guild=True),
+    "privatetickets": discord.Permissions(manage_guild=True),
 }
 
 class ModBot(commands.Bot):

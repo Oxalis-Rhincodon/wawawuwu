@@ -29,7 +29,7 @@ TICKET_TYPES = {
     "support": ("Support", "🎫", "Get help from the staff team"),
     "report": ("Report", "🚨", "Report a member or an incident"),
     "appeal": ("Appeal", "⚖️", "Appeal a warning or timeout"),
-    "private": ("Private", "🔒", "Only senior staff can see this ticket"),
+    "private": ("Game Support", "🔒", "For anything support related when it comes to in game matters"),
 }
 
 

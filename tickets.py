@@ -88,7 +88,7 @@ class TicketPanelView(discord.ui.View):
     async def open_appeal(self, interaction: discord.Interaction, button: discord.ui.Button):
         await self._open(interaction, "appeal")
 
-    @discord.ui.button(label="Private", emoji="🔒", style=discord.ButtonStyle.success, custom_id="ticket:open:private")
+    @discord.ui.button(label="Game Support", emoji="🔒", style=discord.ButtonStyle.success, custom_id="ticket:open:private")
     async def open_private(self, interaction: discord.Interaction, button: discord.ui.Button):
         await self._open(interaction, "private")
 
